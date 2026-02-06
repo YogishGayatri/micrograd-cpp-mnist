@@ -1,0 +1,15 @@
+
+*.o
+*.out
+mnist_train
+.DS_Store
+
+*.ubyte
+*.gz
+train-images*
+train-labels*
+t10k*
+
+
+.vscode/
+.idea/

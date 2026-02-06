@@ -1,0 +1,505 @@
+Reading 60000 images (28x28)...
+--- Epoch 0 ---
+Img 0 Loss: 180.384
+Img 4000 Loss: 47.9605
+Img 8000 Loss: 23.2402
+Img 12000 Loss: 11.2143
+Img 16000 Loss: 4.76858
+Img 20000 Loss: 5.27268
+Img 24000 Loss: 1.89125
+Img 28000 Loss: 2.77502
+Img 32000 Loss: 0.951301
+Img 36000 Loss: 2.5007
+Img 40000 Loss: 1.11935
+Img 44000 Loss: 1.28287
+Img 48000 Loss: 0.920741
+Img 52000 Loss: 1.5243
+Img 56000 Loss: 1.04196
+--- Epoch 1 ---
+Img 0 Loss: 1.34687
+Img 4000 Loss: 0.945627
+Img 8000 Loss: 0.908859
+Img 12000 Loss: 1.21621
+Img 16000 Loss: 0.913288
+Img 20000 Loss: 1.21683
+Img 24000 Loss: 1.01316
+Img 28000 Loss: 0.986257
+Img 32000 Loss: 0.920052
+Img 36000 Loss: 0.986602
+Img 40000 Loss: 0.91349
+Img 44000 Loss: 1.08065
+Img 48000 Loss: 0.912096
+Img 52000 Loss: 1.12694
+Img 56000 Loss: 0.910609
+--- Epoch 2 ---
+Img 0 Loss: 1.07672
+Img 4000 Loss: 0.919141
+Img 8000 Loss: 0.904961
+Img 12000 Loss: 1.09197
+Img 16000 Loss: 0.912104
+Img 20000 Loss: 1.20749
+Img 24000 Loss: 0.917175
+Img 28000 Loss: 0.905391
+Img 32000 Loss: 0.946953
+Img 36000 Loss: 0.926042
+Img 40000 Loss: 0.915645
+Img 44000 Loss: 1.04888
+Img 48000 Loss: 0.917494
+Img 52000 Loss: 0.962833
+Img 56000 Loss: 0.905362
+
+========================================
+  TENSOR PEAK MEMORY: 1261.12 MB
+========================================
+
+--- Starting Evaluation ---
+Reading 10000 images (28x28)...
+Img 0 | Pred: 3 | Actual: 7
+Img 1 | Pred: 3 | Actual: 2
+Img 2 | Pred: 3 | Actual: 1
+Img 3 | Pred: 3 | Actual: 0
+Img 4 | Pred: 3 | Actual: 4
+Img 5 | Pred: 3 | Actual: 1
+Img 6 | Pred: 3 | Actual: 4
+Img 7 | Pred: 3 | Actual: 9
+Img 8 | Pred: 3 | Actual: 5
+Img 9 | Pred: 3 | Actual: 9
+================================
+FINAL ACCURACY: 10.38%
+================================
+Before Normalizing and xaviers sampling
+
+yogishgayatri@Yogishs-MacBook-Air MINSTData % g++ -o minstdata minstmain.cpp ../Tensor/micro.cpp ../Tensor/MLP.cpp
+yogishgayatri@Yogishs-MacBook-Air MINSTData % g++ -o minstdata minstmain.cpp ../Tensor/micro.cpp ../Tensor/MLP.cpp
+yogishgayatri@Yogishs-MacBook-Air MINSTData % ./minstdata 
+Reading 60000 images (28x28)...
+--- Epoch 0 ---
+Img 0 Loss: 9.67284
+Img 4000 Loss: 3.19649
+Img 8000 Loss: 2.85418
+Img 12000 Loss: 2.50225
+Img 16000 Loss: 2.67098
+Img 20000 Loss: 2.49003
+Img 24000 Loss: 1.93769
+Img 28000 Loss: 1.59395
+Img 32000 Loss: 2.0254
+Img 36000 Loss: 2.29408
+Img 40000 Loss: 1.79614
+Img 44000 Loss: 1.85841
+Img 48000 Loss: 1.66518
+Img 52000 Loss: 1.74306
+Img 56000 Loss: 1.57966
+--- Epoch 1 ---
+Img 0 Loss: 1.71966
+Img 4000 Loss: 1.65177
+Img 8000 Loss: 1.90798
+Img 12000 Loss: 1.53864
+Img 16000 Loss: 2.15467
+Img 20000 Loss: 1.97787
+Img 24000 Loss: 1.55982
+Img 28000 Loss: 1.25931
+Img 32000 Loss: 1.81888
+Img 36000 Loss: 2.13828
+Img 40000 Loss: 1.59685
+Img 44000 Loss: 1.53193
+Img 48000 Loss: 1.51552
+Img 52000 Loss: 1.57769
+Img 56000 Loss: 1.5281
+--- Epoch 2 ---
+Img 0 Loss: 1.64277
+Img 4000 Loss: 1.58024
+Img 8000 Loss: 1.85033
+Img 12000 Loss: 1.49449
+Img 16000 Loss: 2.08487
+Img 20000 Loss: 1.91604
+Img 24000 Loss: 1.52266
+Img 28000 Loss: 1.21476
+Img 32000 Loss: 1.78462
+Img 36000 Loss: 2.10905
+Img 40000 Loss: 1.57189
+Img 44000 Loss: 1.43747
+Img 48000 Loss: 1.48226
+Img 52000 Loss: 1.53032
+Img 56000 Loss: 1.51304
+
+========================================
+  TENSOR PEAK MEMORY: 1566.22 MB
+========================================
+
+--- Starting Evaluation ---
+Reading 10000 images (28x28)...
+Img 0 | Pred: 7 | Actual: 7
+Img 1 | Pred: 2 | Actual: 2
+Img 2 | Pred: 1 | Actual: 1
+Img 3 | Pred: 0 | Actual: 0
+Img 4 | Pred: 4 | Actual: 4
+Img 5 | Pred: 1 | Actual: 1
+Img 6 | Pred: 4 | Actual: 4
+Img 7 | Pred: 9 | Actual: 9
+Img 8 | Pred: 4 | Actual: 5
+Img 9 | Pred: 9 | Actual: 9
+================================
+FINAL ACCURACY: 79.77%
+================================
+After that
+
+
+yogishgayatri@Yogishs-MacBook-Air MINSTData % g++ -o minstdata minstmain.cpp ../Tensor/micro.cpp ../Tensor/MLP.cpp
+yogishgayatri@Yogishs-MacBook-Air MINSTData % ./minstdata 
+Reading 60000 images (28x28)...
+--- Epoch 0 ---
+Img 0 Loss: 10.0634
+Img 4000 Loss: 3.28321
+Img 8000 Loss: 2.92263
+Img 12000 Loss: 2.51878
+Img 16000 Loss: 2.73564
+Img 20000 Loss: 2.47076
+Img 24000 Loss: 2.01958
+Img 28000 Loss: 1.64104
+Img 32000 Loss: 2.02509
+Img 36000 Loss: 2.34003
+Img 40000 Loss: 1.82259
+Img 44000 Loss: 1.8666
+Img 48000 Loss: 1.65616
+Img 52000 Loss: 1.75907
+Img 56000 Loss: 1.589
+--- Epoch 1 ---
+Img 0 Loss: 1.69853
+Img 4000 Loss: 1.65203
+Img 8000 Loss: 1.90098
+Img 12000 Loss: 1.53621
+Img 16000 Loss: 2.13871
+Img 20000 Loss: 1.99246
+Img 24000 Loss: 1.58396
+Img 28000 Loss: 1.28309
+Img 32000 Loss: 1.76873
+Img 36000 Loss: 2.13699
+Img 40000 Loss: 1.63582
+Img 44000 Loss: 1.54353
+Img 48000 Loss: 1.51238
+Img 52000 Loss: 1.59385
+Img 56000 Loss: 1.54184
+--- Epoch 2 ---
+Img 0 Loss: 1.63847
+Img 4000 Loss: 1.57342
+Img 8000 Loss: 1.83443
+Img 12000 Loss: 1.50704
+Img 16000 Loss: 2.07506
+Img 20000 Loss: 1.92621
+Img 24000 Loss: 1.53315
+Img 28000 Loss: 1.22976
+Img 32000 Loss: 1.72897
+Img 36000 Loss: 2.09908
+Img 40000 Loss: 1.6096
+Img 44000 Loss: 1.44895
+Img 48000 Loss: 1.47319
+Img 52000 Loss: 1.53962
+Img 56000 Loss: 1.52488
+
+========================================
+  TENSOR PEAK MEMORY: 424.75 MB
+========================================
+
+--- Starting Evaluation ---
+Reading 10000 images (28x28)...
+Img 0 | Pred: 7 | Actual: 7
+Img 1 | Pred: 2 | Actual: 2
+Img 2 | Pred: 1 | Actual: 1
+Img 3 | Pred: 0 | Actual: 0
+Img 4 | Pred: 4 | Actual: 4
+Img 5 | Pred: 1 | Actual: 1
+Img 6 | Pred: 8 | Actual: 4
+Img 7 | Pred: 9 | Actual: 9
+Img 8 | Pred: 4 | Actual: 5
+Img 9 | Pred: 7 | Actual: 9
+================================
+FINAL ACCURACY: 79.11%
+================================
+
+After working on lambda exp pointers and reducing the memory footprint
+
+yogishgayatri@Yogishs-MacBook-Air MINSTData % g++ -o minstdata minstmain.cpp ../Tensor/micro.cpp ../Tensor/MLP.cpp 
+yogishgayatri@Yogishs-MacBook-Air MINSTData % ./minstdata 
+Reading 60000 images (28x28)...
+--- Epoch 0 ---
+Img 0 Loss: 9.76586
+Img 4000 Loss: 2.68601
+Img 8000 Loss: 1.74642
+Img 12000 Loss: 1.96689
+Img 16000 Loss: 1.40768
+Img 20000 Loss: 1.8285
+Img 24000 Loss: 1.81676
+Img 28000 Loss: 1.73692
+Img 32000 Loss: 1.79147
+Img 36000 Loss: 1.90625
+Img 40000 Loss: 1.7425
+Img 44000 Loss: 1.43244
+Img 48000 Loss: 1.37174
+Img 52000 Loss: 1.55643
+Img 56000 Loss: 1.49085
+--- Epoch 1 ---
+Img 0 Loss: 1.53179
+Img 4000 Loss: 1.53526
+Img 8000 Loss: 1.41707
+Img 12000 Loss: 1.86291
+Img 16000 Loss: 1.84736
+Img 20000 Loss: 1.5038
+Img 24000 Loss: 1.56687
+Img 28000 Loss: 1.95241
+Img 32000 Loss: 1.88385
+Img 36000 Loss: 1.72874
+Img 40000 Loss: 1.43141
+Img 44000 Loss: 1.45474
+Img 48000 Loss: 1.67511
+Img 52000 Loss: 1.77794
+Img 56000 Loss: 1.71287
+--- Epoch 2 ---
+Img 0 Loss: 1.14068
+Img 4000 Loss: 1.82143
+Img 8000 Loss: 1.39005
+Img 12000 Loss: 1.7892
+Img 16000 Loss: 1.3789
+Img 20000 Loss: 1.44565
+Img 24000 Loss: 2.08807
+Img 28000 Loss: 1.5775
+Img 32000 Loss: 1.26787
+Img 36000 Loss: 1.40971
+Img 40000 Loss: 1.46293
+Img 44000 Loss: 1.53924
+Img 48000 Loss: 1.37246
+Img 52000 Loss: 1.46776
+Img 56000 Loss: 1.55572
+
+========================================
+  TENSOR PEAK MEMORY: 432.562 MB
+========================================
+
+--- Starting Evaluation ---
+Reading 10000 images (28x28)...
+Img 0 | Pred: 7 | Actual: 7
+Img 1 | Pred: 2 | Actual: 2
+Img 2 | Pred: 1 | Actual: 1
+Img 3 | Pred: 0 | Actual: 0
+Img 4 | Pred: 4 | Actual: 4
+Img 5 | Pred: 1 | Actual: 1
+Img 6 | Pred: 4 | Actual: 4
+Img 7 | Pred: 9 | Actual: 9
+Img 8 | Pred: 5 | Actual: 5
+Img 9 | Pred: 9 | Actual: 9
+================================
+FINAL ACCURACY: 86.92%
+================================
+
+
+yogishgayatri@Yogishs-MacBook-Air MINSTData % g++ -o minstdata minstmain.cpp ../Tensor/micro.cpp ../Tensor/MLP.cpp 
+yogishgayatri@Yogishs-MacBook-Air MINSTData % ./minstdata 
+Reading 60000 images (28x28)...
+--- Epoch 0 ---
+Img 0 Loss: 10.2919
+Img 4000 Loss: 3.32819
+Img 8000 Loss: 2.73442
+Img 12000 Loss: 2.42421
+Img 16000 Loss: 1.93123
+Img 20000 Loss: 1.80266
+Img 24000 Loss: 1.65771
+Img 28000 Loss: 1.37907
+Img 32000 Loss: 1.30618
+Img 36000 Loss: 1.31182
+Img 40000 Loss: 1.21642
+Img 44000 Loss: 1.36308
+Img 48000 Loss: 0.891851
+Img 52000 Loss: 1.2722
+Img 56000 Loss: 1.2254
+--- Epoch 1 ---
+Img 0 Loss: 0.792964
+Img 4000 Loss: 0.98494
+Img 8000 Loss: 0.817094
+Img 12000 Loss: 0.785378
+Img 16000 Loss: 0.671774
+Img 20000 Loss: 1.49538
+Img 24000 Loss: 0.858736
+Img 28000 Loss: 0.826028
+Img 32000 Loss: 1.11816
+Img 36000 Loss: 0.814362
+Img 40000 Loss: 1.10536
+Img 44000 Loss: 1.19066
+Img 48000 Loss: 1.13486
+Img 52000 Loss: 0.598865
+Img 56000 Loss: 0.863793
+--- Epoch 2 ---
+Img 0 Loss: 0.781695
+Img 4000 Loss: 0.750814
+Img 8000 Loss: 1.17624
+Img 12000 Loss: 0.879312
+Img 16000 Loss: 0.638852
+Img 20000 Loss: 0.85532
+Img 24000 Loss: 0.937566
+Img 28000 Loss: 0.815139
+Img 32000 Loss: 0.745474
+Img 36000 Loss: 0.596818
+Img 40000 Loss: 0.378366
+Img 44000 Loss: 0.946352
+Img 48000 Loss: 1.04004
+Img 52000 Loss: 0.62703
+Img 56000 Loss: 1.03377
+--- Learning Rate decayed to 0.0005 ---
+--- Epoch 3 ---
+Img 0 Loss: 0.950244
+Img 4000 Loss: 0.597985
+Img 8000 Loss: 0.844611
+Img 12000 Loss: 0.836357
+Img 16000 Loss: 0.774744
+Img 20000 Loss: 0.557381
+Img 24000 Loss: 0.727062
+Img 28000 Loss: 0.846996
+Img 32000 Loss: 0.558238
+Img 36000 Loss: 0.570583
+Img 40000 Loss: 0.761734
+Img 44000 Loss: 0.521183
+Img 48000 Loss: 0.582161
+Img 52000 Loss: 0.566055
+Img 56000 Loss: 0.990246
+--- Epoch 4 ---
+Img 0 Loss: 0.302774
+Img 4000 Loss: 1.00132
+Img 8000 Loss: 0.731122
+Img 12000 Loss: 0.923009
+Img 16000 Loss: 0.629445
+Img 20000 Loss: 0.85876
+Img 24000 Loss: 0.739233
+Img 28000 Loss: 0.72379
+Img 32000 Loss: 0.816915
+Img 36000 Loss: 0.361682
+Img 40000 Loss: 1.0002
+Img 44000 Loss: 0.605598
+Img 48000 Loss: 0.887367
+Img 52000 Loss: 0.433728
+Img 56000 Loss: 0.230624
+
+========================================
+  TENSOR PEAK MEMORY: 427.078 MB
+========================================
+
+--- Starting Evaluation ---
+Reading 10000 images (28x28)...
+Img 0 | Pred: 7 | Actual: 7
+Img 1 | Pred: 2 | Actual: 2
+Img 2 | Pred: 1 | Actual: 1
+Img 3 | Pred: 0 | Actual: 0
+Img 4 | Pred: 4 | Actual: 4
+Img 5 | Pred: 1 | Actual: 1
+Img 6 | Pred: 4 | Actual: 4
+Img 7 | Pred: 9 | Actual: 9
+Img 8 | Pred: 4 | Actual: 5
+Img 9 | Pred: 9 | Actual: 9
+================================
+FINAL ACCURACY: 91.16%
+================================
+applying the tanh at the last and then randomizing the input
+
+yogishgayatri@Yogishs-MacBook-Air MINSTData % g++ -o minstdata minstmain.cpp ../Tensor/micro.cpp ../Tensor/MLP.cpp 
+yogishgayatri@Yogishs-MacBook-Air MINSTData % ./minstdata 
+Reading 60000 images (28x28)...
+--- Epoch 0 ---
+Img 0 Loss: 0.113371
+Img 4000 Loss: 0.0157113
+Img 8000 Loss: 0.0181681
+Img 12000 Loss: 0.00685348
+Img 16000 Loss: 0.0142004
+Img 20000 Loss: 0.00332018
+Img 24000 Loss: 0.00521044
+Img 28000 Loss: 0.00642366
+Img 32000 Loss: 0.00520797
+Img 36000 Loss: 0.00375481
+Img 40000 Loss: 0.0179084
+Img 44000 Loss: 0.0168304
+Img 48000 Loss: 0.0064574
+Img 52000 Loss: 0.00784737
+Img 56000 Loss: 0.0121678
+--- Epoch 1 ---
+Img 0 Loss: 0.00733657
+Img 4000 Loss: 0.0156079
+Img 8000 Loss: 0.0183213
+Img 12000 Loss: 0.00687293
+Img 16000 Loss: 0.00510819
+Img 20000 Loss: 0.0132825
+Img 24000 Loss: 0.010585
+Img 28000 Loss: 0.00429631
+Img 32000 Loss: 0.0130574
+Img 36000 Loss: 0.00596185
+Img 40000 Loss: 0.013197
+Img 44000 Loss: 0.0094865
+Img 48000 Loss: 0.00315835
+Img 52000 Loss: 0.00417997
+Img 56000 Loss: 0.0103517
+--- Epoch 2 ---
+Img 0 Loss: 0.0030951
+Img 4000 Loss: 0.00509756
+Img 8000 Loss: 0.0115005
+Img 12000 Loss: 0.0141327
+Img 16000 Loss: 0.00303961
+Img 20000 Loss: 0.00376971
+Img 24000 Loss: 0.00660083
+Img 28000 Loss: 0.0212618
+Img 32000 Loss: 0.0112856
+Img 36000 Loss: 0.00417007
+Img 40000 Loss: 0.0100496
+Img 44000 Loss: 0.00610689
+Img 48000 Loss: 0.00617238
+Img 52000 Loss: 0.00695687
+Img 56000 Loss: 0.00110559
+--- Learning Rate decayed to 0.0005 ---
+--- Epoch 3 ---
+Img 0 Loss: 0.00559508
+Img 4000 Loss: 0.00787682
+Img 8000 Loss: 0.00356108
+Img 12000 Loss: 0.00170319
+Img 16000 Loss: 0.00704551
+Img 20000 Loss: 0.00133257
+Img 24000 Loss: 0.00604207
+Img 28000 Loss: 0.00212354
+Img 32000 Loss: 0.00330614
+Img 36000 Loss: 0.0030089
+Img 40000 Loss: 0.00792468
+Img 44000 Loss: 0.00189653
+Img 48000 Loss: 0.00251444
+Img 52000 Loss: 0.00372539
+Img 56000 Loss: 0.00151247
+--- Epoch 4 ---
+Img 0 Loss: 0.00179238
+Img 4000 Loss: 0.00392574
+Img 8000 Loss: 0.00312059
+Img 12000 Loss: 0.00265261
+Img 16000 Loss: 0.00915366
+Img 20000 Loss: 0.00901367
+Img 24000 Loss: 0.000839834
+Img 28000 Loss: 0.00156651
+Img 32000 Loss: 0.00142434
+Img 36000 Loss: 0.00860984
+Img 40000 Loss: 0.00210491
+Img 44000 Loss: 0.00105119
+Img 48000 Loss: 0.00293059
+Img 52000 Loss: 0.00578405
+Img 56000 Loss: 0.00570022
+
+========================================
+  TENSOR PEAK MEMORY: 443.516 MB
+========================================
+
+--- Starting Evaluation ---
+Reading 10000 images (28x28)...
+Img 0 | Pred: 7 | Actual: 7
+Img 1 | Pred: 2 | Actual: 2
+Img 2 | Pred: 1 | Actual: 1
+Img 3 | Pred: 0 | Actual: 0
+Img 4 | Pred: 4 | Actual: 4
+Img 5 | Pred: 1 | Actual: 1
+Img 6 | Pred: 4 | Actual: 4
+Img 7 | Pred: 9 | Actual: 9
+Img 8 | Pred: 6 | Actual: 5
+Img 9 | Pred: 9 | Actual: 9
+================================
+FINAL ACCURACY: 96.1%
+================================
+
+After applying the MSE error and then increasing 784 -> 64 -> 10 to 784 -> 516 -> 256 -> 10
