@@ -1,15 +1,22 @@
+# --- Compiled Binaries ---
+main_exec
+MLP
+micrograd
+Tensorgrad
 
-*.o
+# Standard C++ ignores
 *.out
-mnist_train
+*.o
+*.dSYM
 .DS_Store
 
+# --- Dataset ---
 *.ubyte
 *.gz
 train-images*
 train-labels*
 t10k*
 
-
+# --- IDEs ---
 .vscode/
 .idea/
